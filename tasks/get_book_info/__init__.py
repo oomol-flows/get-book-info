@@ -1,9 +1,6 @@
 from oocana import Context
 import typing
 from .book_sources import (
-    get_douban_book_info,
-    get_dangdang_book_info,
-    get_jd_book_info,
     get_open_library_book_info,
     get_google_books_info
 )
@@ -40,17 +37,12 @@ def main(params: Inputs, context: Context) -> Outputs:
     }
 
 def get_book_info(title, author):
-    # Try Chinese sources first for better Chinese book support
-    douban_info = get_douban_book_info(title, author)
-    dangdang_info = get_dangdang_book_info(title, author)
-    jd_info = get_jd_book_info(title, author)
-    
     # Then try international sources
     open_library_info = get_open_library_book_info(title, author)
     google_books_info = get_google_books_info(title, author)
 
     # Collect all available information
-    all_sources = [douban_info, dangdang_info, jd_info, open_library_info, google_books_info]
+    all_sources = [open_library_info, google_books_info]
     available_sources = [info for info in all_sources if info is not None]
     
     if not available_sources:
