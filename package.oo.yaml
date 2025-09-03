@@ -4,3 +4,8 @@ scripts:
     npm install
     poetry install --no-root
 icon: ./icon.png
+name: get-book-info
+description: Enter the book title and author name, and output the book information
+displayName: Get Book Info
+releaseNotes: init
+repository: https://github.com/oomol-flows/get-book-info.git
