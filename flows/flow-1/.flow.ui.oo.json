@@ -1,0 +1,13 @@
+{
+  "nodes": {
+    "get_book_info#1": {
+      "contentWidth": 872.74609375,
+      "rfNode": {
+        "position": {
+          "x": 199,
+          "y": 183
+        }
+      }
+    }
+  }
+}

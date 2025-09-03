@@ -1,0 +1,37 @@
+ui:
+  default_width: 450
+inputs_def:
+  - handle: title
+    json_schema:
+      type: string
+  - handle: author
+    json_schema:
+      type: string
+    value:
+    nullable: true
+outputs_def:
+  - handle: title
+    json_schema:
+      type: string
+  - handle: author
+    json_schema:
+      type: string
+  - handle: first_publish_year
+    json_schema:
+      type: string
+  - handle: isbn
+    json_schema:
+      type: string
+  - handle: cover_url
+    json_schema:
+      type: string
+  - handle: description
+    json_schema:
+      type: string
+executor:
+  name: python
+  options:
+    entry: __init__.py
+    spawn: false
+icon: ":carbon:notebook:"
+title: Get Book Info

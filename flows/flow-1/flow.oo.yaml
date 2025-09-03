@@ -1,0 +1,8 @@
+nodes:
+  - node_id: get_book_info#1
+    task: self::get_book_info
+    inputs_from:
+      - handle: title
+        value: 活着
+      - handle: author
+        value:
