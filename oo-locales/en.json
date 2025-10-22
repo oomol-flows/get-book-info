@@ -1,0 +1,9 @@
+{
+  "display-name": "Get Book Info",
+  "description": "Enter the book title and author name, and output the book information",
+  "enter-the-book-title-and-author-name-and-output-the-book-informa": "Enter the book title and author name, and output the book information",
+  "get-book-info": "Get Book Info",
+  "search-for-book-information-by-title-and-author-name-returns-com": "Search for book information by title and author name, returns comprehensive book details including publication year, ISBN, cover image, and description",
+  "the-title-of-the-book-to-search-for": "The title of the book to search for",
+  "the-author-name-optional-helps-improve-search-accuracy": "The author name (optional, helps improve search accuracy)"
+}

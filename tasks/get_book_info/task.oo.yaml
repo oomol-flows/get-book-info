@@ -2,11 +2,11 @@ ui:
   default_width: 450
 inputs_def:
   - handle: title
-    description: "The title of the book to search for"
+    description: "%the-title-of-the-book-to-search-for%"
     json_schema:
       type: string
   - handle: author
-    description: "The author name (optional, helps improve search accuracy)"
+    description: "%the-author-name-optional-helps-improve-search-accuracy%"
     json_schema:
       type: string
     value:
@@ -48,7 +48,5 @@ executor:
     entry: __init__.py
     spawn: false
 icon: ":carbon:notebook:"
-title: Get Book Info
-description: "Search for book information by title and author name, returns
-  comprehensive book details including publication year, ISBN, cover image, and
-  description"
+title: "%get-book-info%"
+description: "%search-for-book-information-by-title-and-author-name-returns-com%"

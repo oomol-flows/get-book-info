@@ -6,4 +6,4 @@ nodes:
         value: ""
       - handle: author
         value:
-    description: Enter the book title and author name, and output the book information
+    description: "%enter-the-book-title-and-author-name-and-output-the-book-informa%"
