@@ -1,8 +1,8 @@
 {
-  "display-name": "获取 书籍 信息",
+  "display-name": "获取书籍信息",
   "description": "输入书名和作者姓名，输出书籍信息",
   "enter-the-book-title-and-author-name-and-output-the-book-informa": "输入书名和作者姓名，输出书籍信息",
-  "get-book-info": "获取 书籍 信息",
+  "get-book-info": "获取书籍信息",
   "search-for-book-information-by-title-and-author-name-returns-com": "通过书名和作者姓名搜索图书信息，返回包括出版年份、ISBN、封面图片和简介在内的全面图书详情。",
   "the-title-of-the-book-to-search-for": "要搜索的书名",
   "the-author-name-optional-helps-improve-search-accuracy": "作者姓名（可选，有助于提高搜索准确性）"
