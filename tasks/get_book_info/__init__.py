@@ -11,29 +11,36 @@ class Inputs(typing.TypedDict):
     title: str
     author: str | None
 class Outputs(typing.TypedDict):
-    title: str
-    author: str
-    first_publish_year: str
-    isbn: str
-    cover_url: str
-    description: str
+    title: typing.NotRequired[str | None]
+    author: typing.NotRequired[str | None]
+    first_publish_year: typing.NotRequired[str | None]
+    isbn: typing.NotRequired[str | None]
+    cover_url: typing.NotRequired[str | None]
+    description: typing.NotRequired[str | None]
 #endregion
 
 def main(params: Inputs, context: Context) -> Outputs:
     title = params["title"]
     author = params.get("author")
-    
+
     book_info = get_book_info(title, author)
     if not book_info:
-        raise ValueError(f"未找到书籍信息: {title} - {author}")
-    
+        return {
+            "title": None,
+            "author": None,
+            "first_publish_year": None,
+            "isbn": None,
+            "cover_url": None,
+            "description": None
+        }
+
     return {
         "title": book_info["title"],
         "author": ", ".join(book_info["author"]) if isinstance(book_info["author"], list) else str(book_info["author"]),
-        "first_publish_year": str(book_info["first_publish_year"]) if book_info["first_publish_year"] else "",
-        "isbn": book_info["isbn"][0] if book_info["isbn"] else "",
-        "cover_url": book_info["cover_url"] or "",
-        "description": book_info["description"] or ""
+        "first_publish_year": str(book_info["first_publish_year"]) if book_info["first_publish_year"] else None,
+        "isbn": book_info["isbn"][0] if book_info["isbn"] else None,
+        "cover_url": book_info["cover_url"] or None,
+        "description": book_info["description"] or None
     }
 
 def get_book_info(title, author):

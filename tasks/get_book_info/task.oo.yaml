@@ -2,32 +2,46 @@ ui:
   default_width: 450
 inputs_def:
   - handle: title
+    description: "The title of the book to search for"
     json_schema:
       type: string
   - handle: author
+    description: "The author name (optional, helps improve search accuracy)"
     json_schema:
       type: string
     value:
     nullable: true
 outputs_def:
   - handle: title
+    description: "The official title of the book"
     json_schema:
       type: string
+    nullable: true
   - handle: author
+    description: "The author(s) who wrote the book"
     json_schema:
       type: string
+    nullable: true
   - handle: first_publish_year
+    description: "The year when the book was first published"
     json_schema:
       type: string
+    nullable: true
   - handle: isbn
+    description: "The ISBN number (unique identifier for the book)"
     json_schema:
       type: string
+    nullable: true
   - handle: cover_url
+    description: "URL of the book's cover image"
     json_schema:
       type: string
+    nullable: true
   - handle: description
+    description: "A summary or overview of what the book is about"
     json_schema:
       type: string
+    nullable: true
 executor:
   name: python
   options:
@@ -35,3 +49,6 @@ executor:
     spawn: false
 icon: ":carbon:notebook:"
 title: Get Book Info
+description: "Search for book information by title and author name, returns
+  comprehensive book details including publication year, ISBN, cover image, and
+  description"

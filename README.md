@@ -1,48 +1,85 @@
-# Book Info
+# Get Book Info 📚
 
-Book Info is your personal book companion that helps you discover, organize, and track your reading journey. Whether you're a casual reader or a book enthusiast, this application makes managing your books effortless and enjoyable.
+A simple workflow tool that helps you quickly find detailed information about any book by entering its title and author name.
 
-## What You Can Do
+## What Does This Tool Do?
 
-### 📚 Discover New Books
-- Search for any book by title, author, or ISBN
-- Get detailed information including summaries, ratings, and reviews
-- Browse trending books and recommendations
-- Find books similar to your favorites
+This OOMOL workflow searches for book information and provides you with comprehensive details about the book you're looking for. Simply enter the book title (and optionally the author's name), and the tool will automatically fetch relevant information for you.
 
-### 📖 Organize Your Library
-- Create custom bookshelves for different genres or reading lists
-- Mark books as "Want to Read", "Currently Reading", or "Completed"
-- Add personal notes and ratings to each book
-- Track your reading progress with visual indicators
+## What Information Can You Get?
 
-### 🎯 Track Your Reading Goals
-- Set yearly reading challenges and monitor your progress
-- View statistics about your reading habits
-- Track how many pages you've read and how long books take you
-- Get insights into your favorite genres and authors
+When you search for a book, this tool provides:
 
-### 🔍 Smart Recommendations
-- Receive personalized book suggestions based on your reading history
-- Discover hidden gems that match your interests
-- Get notified when new books from your favorite authors are released
+- **Book Title** - The official title of the book
+- **Author Name** - The author(s) who wrote the book
+- **First Publication Year** - When the book was first published
+- **ISBN Number** - The unique identifier for the book
+- **Cover Image** - A picture of the book's cover
+- **Description** - A summary or overview of what the book is about
 
-### 📱 Access Anywhere
-- Your library syncs across all your devices
-- Access your book information even when offline
-- Quick search and filtering to find any book instantly
+## How to Use
+
+1. **Enter Book Title**: Type in the name of the book you want to search for
+2. **Enter Author Name** (Optional): If you know the author's name, you can include it to get more accurate results
+3. **Run the Workflow**: The tool will automatically search and retrieve the book information
+4. **View Results**: All the book details will be displayed for you to review
+
+## Workflow Blocks
+
+This workflow consists of the following building block:
+
+### 📖 Get Book Info
+
+This is the main block that does all the work:
+
+- **What it does**: Searches book databases to find information about your requested book
+- **What you need to provide**:
+  - Book title (required)
+  - Author name (optional, but helps get better results)
+- **What you get back**: Complete book details including:
+  - Title
+  - Author
+  - First publication year
+  - ISBN number
+  - Cover image URL
+  - Book description
+
+## Who Is This For?
+
+This tool is perfect for:
+
+- **Book lovers** who want quick access to book information
+- **Researchers** who need to gather book details for their work
+- **Librarians** organizing book collections
+- **Students** working on book reports or research projects
+- **Anyone** curious about learning more about a specific book
+
+## Example Use Case
+
+Let's say you want to find information about a book called "The Great Gatsby":
+
+1. Enter "The Great Gatsby" in the title field
+2. Optionally, enter "F. Scott Fitzgerald" in the author field
+3. Run the workflow
+4. You'll receive all available information about the book, including when it was published, its ISBN number, a cover image, and a description of the story
 
 ## Getting Started
 
-1. **Search for a book** - Type any book title or author in the search bar
-2. **Add to your library** - Click "Add to My Books" to save it to your collection
-3. **Start reading** - Update your progress as you read
-4. **Share your thoughts** - Rate books and write reviews to help other readers
+To use this workflow in your OOMOL workspace:
 
-## Perfect For
-- Book club members who want to organize group reads
-- Students managing academic reading lists
-- Anyone who wants to read more and track their progress
-- Gift-givers looking for the perfect book recommendations
+1. Open the workflow in OOMOL
+2. Enter the book title in the input field
+3. Add the author name if you know it (this helps improve search accuracy)
+4. Run the workflow
+5. View the results with all the book information
 
-Start building your personal library today and never lose track of a great book again!
+## Questions or Issues?
+
+If you have any questions about using this tool or encounter any issues, please visit the project repository at:
+https://github.com/oomol-flows/get-book-info
+
+---
+
+**Version**: 0.0.2
+**Project Name**: get-book-info
+**Last Updated**: This workflow is actively maintained to ensure accurate and reliable book information retrieval.

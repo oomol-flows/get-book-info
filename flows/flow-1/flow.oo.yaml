@@ -3,7 +3,7 @@ nodes:
     task: self::get_book_info
     inputs_from:
       - handle: title
-        value: 羊脂球
+        value: ""
       - handle: author
         value:
     description: Enter the book title and author name, and output the book information
