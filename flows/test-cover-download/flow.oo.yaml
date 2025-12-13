@@ -1,0 +1,11 @@
+title: Test Cover Download
+nodes:
+  - node_id: get_book_info#1
+    task: self::get_book_info
+    inputs_from:
+      - handle: title
+        value: "The Great Gatsby"
+      - handle: author
+        value: "F. Scott Fitzgerald"
+      - handle: cover_file
+        value: "/oomol-driver/oomol-storage/covers/great_gatsby.jpg"

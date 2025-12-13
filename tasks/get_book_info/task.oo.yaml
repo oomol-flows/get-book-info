@@ -42,6 +42,11 @@ outputs_def:
     json_schema:
       type: string
     nullable: true
+  - handle: cover_file
+    description: "Path to the downloaded cover image file"
+    json_schema:
+      type: string
+    nullable: true
 executor:
   name: python
   options:
